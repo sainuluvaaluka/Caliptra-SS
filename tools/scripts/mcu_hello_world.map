@@ -1,0 +1,494 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a(libc_a-memset.o)
+                              mci.o (memset)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/rv32imc/ilp32/libgcc.a
+LOAD mcu_crt0.o
+LOAD mcu_hello_world.o
+LOAD printf.o
+LOAD caliptra_ss_lib.o
+LOAD mci.o
+LOAD fuse_ctrl.o
+LOAD lc_ctrl.o
+LOAD wdt.o
+LOAD /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+LOAD /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+LOAD /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/rv32imc/ilp32/libgcc.a
+START GROUP
+LOAD /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a
+LOAD /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libgloss.a
+END GROUP
+LOAD /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/rv32imc/ilp32/libgcc.a
+                0x50000000                        . = 0x50000000
+
+.dccm           0x50000000        0x4
+ *(.dccm*)
+ .dccm          0x50000000        0x4 mcu_hello_world.o
+                0x50000004                        . = ALIGN (0x4)
+                0x50000004                        _dccm_end = .
+
+.data           0x50000004      0x76c
+ *(.data)
+ .data          0x50000004        0x0 mcu_crt0.o
+ .data          0x50000004        0x0 mcu_hello_world.o
+ .data          0x50000004        0x0 printf.o
+ .data          0x50000004        0x0 caliptra_ss_lib.o
+ .data          0x50000004        0x0 mci.o
+ .data          0x50000004        0x0 fuse_ctrl.o
+ .data          0x50000004      0x760 lc_ctrl.o
+                0x50000004                raw_unlock_token
+                0x50000014                use_token
+                0x5000002c                state_sequence
+                0x50000080                trans_matrix
+ .data          0x50000764        0x0 wdt.o
+ .data          0x50000764        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .data          0x50000764        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+ .data          0x50000764        0x0 /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a(libc_a-memset.o)
+ *(.data.*)
+ *(.sdata)
+ .sdata         0x50000764        0x8 mcu_hello_world.o
+                0x50000764                verbosity_g
+                0x50000768                stdout
+ .sdata         0x5000076c        0x4 caliptra_ss_lib.o
+                0x5000076c                state
+ *(.sdata.*)
+                0x50000770                        . = ALIGN (0x4)
+                0x50000770                        _data_end = .
+
+.bss            0x50000770     0x1558
+ *(.bss)
+ .bss           0x50000770        0x0 mcu_crt0.o
+ .bss           0x50000770        0x0 mcu_hello_world.o
+ .bss           0x50000770        0x0 printf.o
+ .bss           0x50000770        0x0 caliptra_ss_lib.o
+ .bss           0x50000770     0x1548 mci.o
+                0x50000770                excluded_registers_bitmap
+                0x50001354                g_expected_data_dict
+ .bss           0x50001cb8        0x0 fuse_ctrl.o
+ .bss           0x50001cb8        0x0 lc_ctrl.o
+ .bss           0x50001cb8        0x0 wdt.o
+ .bss           0x50001cb8        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .bss           0x50001cb8        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+ .bss           0x50001cb8        0x0 /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a(libc_a-memset.o)
+ *(.sbss)
+ .sbss          0x50001cb8        0x8 caliptra_ss_lib.o
+                0x50001cb8                cfg_caliptra_axi_with_param
+                0x50001cbc                valid_mbox_instances
+ .sbss          0x50001cc0        0x5 mci.o
+                0x50001cc8                        . = ALIGN (0x4)
+ *fill*         0x50001cc5        0x3 0000
+                0x50001cc8                        _bss_end = .
+                0x50002cd0                        STACK = (ALIGN (0x10) + 0x1000)
+                0x00000001                        ASSERT ((STACK < 0x50004000), ERROR: STACK allocation exceeds DCCM size of 16KiB)
+                0x80000000                        . = 0x80000000
+
+.text           0x80000000     0x6ebc
+ *(.text*)
+ .text          0x80000000        0x0 mcu_crt0.o
+ .text.init     0x80000000      0x2fa mcu_crt0.o
+                0x80000000                _start
+                0x80000030                _finish
+ .text          0x800002fa        0x0 mcu_hello_world.o
+ .text.startup  0x800002fa       0x96 mcu_hello_world.o
+                0x800002fa                main
+ .text          0x80000390      0x616 printf.o
+                0x80000390                whisperPrintfImpl
+                0x80000900                whisperPrintf
+                0x80000922                putchar
+                0x80000936                putc
+                0x8000094a                puts
+                0x80000972                printf
+                0x80000994                get_mcycle
+ .text          0x800009a6     0x20d8 caliptra_ss_lib.o
+                0x800009a6                xorshift32
+                0x800009c6                reset_fc_lcc_rtl
+                0x80000a0a                write_read_check
+                0x80000a84                get_random_address
+                0x80000a92                read_check
+                0x80000aec                mcu_set_fw_sram_exec_region_size
+                0x80000b2e                mcu_set_cptra_dma_axi_user
+                0x80000b70                mcu_mci_boot_go
+                0x80000ba8                mcu_mci_poll_exec_lock
+                0x80000c02                mcu_mci_req_reset
+                0x80000c0e                mcu_cptra_wait_for_fuses
+                0x80000c62                mcu_cptra_set_fuse_done
+                0x80000c86                mcu_cptra_advance_brkpoint
+                0x80000d48                mcu_cptra_user_init
+                0x80000d76                mcu_mbox_clear_lock_out_of_reset
+                0x80000de6                mcu_mbox_update_status
+                0x80000e28                mcu_mbox_wait_for_user_lock
+                0x80000eae                mcu_mbox_wait_for_user_execute
+                0x80000f48                mcu_mbox_clear_mbox_cmd_avail_interrupt
+                0x80000f88                mcu_mbox_clear_soc_req_while_mcu_lock_interrupt
+                0x80000fc4                mcu_mbox_wait_for_soc_req_while_mcu_lock_interrupt
+                0x8000104e                is_mcu_mbox_clear_soc_req_while_mcu_lock_interrupt_set
+                0x8000108e                mcu_mbox_wait_for_soc_data_avail_interrupt
+                0x80001120                is_mcu_mbox_soc_data_avail_interrupt_set
+                0x80001162                clear_mcu_mbox_soc_data_avail_interrupt
+                0x800011d0                is_only_mcu_mbox_sb_ecc_interrupt_set
+                0x80001212                is_only_mcu_mbox_db_ecc_interrupt_set
+                0x80001252                clear_mcu_mbox_clear_sb_ecc_interrupt
+                0x800012c0                clear_mcu_mbox_clear_db_ecc_interrupt
+                0x8000132a                mcu_mbox_configure_valid_axi
+                0x800013ba                mcu_mbox_generate_invalid_axi
+                0x800013cc                mcu_mbox_acquire_lock
+                0x8000144c                mcu_cptra_mbox_acquire_lock
+                0x800014ba                mcu_cptra_mbox_wait_for_status
+                0x80001536                mcu_wait_for_mcu_reset_req_interrupt
+                0x800015a8                mcu_mbox_wait_for_user_to_be_mcu
+                0x80001634                mcu_mbox_wait_for_target_status_done
+                0x800016c6                is_mcu_mbox_target_done_interrupt_set
+                0x80001706                mcu_mbox_clear_target_done_interrupt
+                0x8000176c                mcu_clear_reset_req_interrupt
+                0x800017c8                decode_single_valid_mbox
+                0x80001814                is_caliptra_axi_param
+                0x80001824                mcu_mbox_get_sram_size_kb
+                0x80001846                mcu_mbox_gen_rand_dword_addr
+                0x80001870                mcu_cptra_poll_mb_ready
+                0x800018c8                mcu_cptra_mbox_cmd
+                0x80001a88                boot_i3c_reg
+                0x80001c22                boot_i3c_standby_ctrl_mode
+                0x80001c6c                write_i3c_socmgmtif_registers
+                0x80001cca                boot_i3c_socmgmt_if
+                0x80001da4                boot_i3c_core
+                0x80001f6e                cptra_prod_rom_boot_go
+                0x800020f0                update_cptra_wdt_cfg
+                0x8000210a                update_cptra_fuse_cfg
+                0x800022f2                mcu_cptra_init
+                0x800027d4                update_pqc_key_type
+                0x80002830                boot_mcu
+ .text          0x80002a7e     0x2282 mci.o
+                0x80002a7e                get_mcu_sram_size
+                0x80002a8a                get_mcu_sram_size_byte
+                0x80002a98                get_mcu_sram_end_addr
+                0x80002aae                get_mcu_sram_last_dword
+                0x80002ac6                get_mcu_sram_execution_region_start
+                0x80002acc                get_mcu_sram_execution_region_end
+                0x80002ae0                get_fw_sram_exec_region_less_than_sram_size
+                0x80002af6                get_is_sram_protected_region
+                0x80002b24                get_mcu_sram_protected_region_start
+                0x80002b36                get_mcu_sram_protected_region_end
+                0x80002b4c                mci_reg_read
+                0x80002b50                mci_reg_write
+                0x80002b54                get_group_name
+                0x80002b76                get_register_count
+                0x80002baa                get_register_info
+                0x80002be6                find_register_by_address
+                0x80002c4a                get_total_register_count
+                0x80002c7a                init_reg_exp_dict
+                0x80002f2c                reset_exp_reg_data
+                0x80003102                set_reg_exp_data
+                0x8000369a                get_reg_exp_data
+                0x800036cc                get_known_register_value
+                0x800036e2                exclude_register
+                0x80003750                is_register_excluded
+                0x80003794                init_excluded_registers
+                0x800037ea                write_random_to_register_group_and_track
+                0x80003a20                write_to_register_group_and_track
+                0x80003c16                read_register_group_and_verify
+                0x80004466                read_register_group_and_track
+                0x80004682                init_mask_dict
+                0x80004b9e                add_mask_entry
+                0x80004bce                get_register_mask
+                0x80004c04                mci_init
+ .text          0x80004d00     0x1578 fuse_ctrl.o
+                0x80004d00                grant_mcu_for_fc_writes
+                0x80004d4e                revoke_grant_mcu_for_fc_writes
+                0x80004d9c                grant_caliptra_core_for_fc_writes
+                0x80004dea                wait_dai_op_idle
+                0x80004ea6                initialize_otp_controller
+                0x800050cc                dai_wr
+                0x80005274                dai_wr_array
+                0x80005498                dai_rd
+                0x80005632                calculate_digest
+                0x800057ec                dai_zer
+                0x800059c8                shuffled_dai_wr
+                0x80005c90                shuffled_dai_rd
+                0x80005ed4                calculate_digest_without_addr
+                0x8000606e                zeroize_without_addr
+                0x80006208                is_caliptra_secret_addr
+                0x80006228                disable_fc_all_ones_sva
+                0x80006250                enable_fc_all_ones_sva
+ .text          0x80006278      0x928 lc_ctrl.o
+                0x80006278                lcc_initialization
+                0x800063ac                force_lcc_tokens
+                0x800063d4                sw_transition_req
+                0x800067d4                start_state_transition
+                0x800067e4                transition_state
+                0x80006808                transition_state_without_reset
+                0x80006818                transition_state_check
+                0x80006936                force_PPD_pin
+                0x8000695e                read_lc_state
+                0x80006a12                check_lc_state
+                0x80006b06                read_lc_counter
+                0x80006b50                disable_lcc_SVAs
+                0x80006b78                enable_lcc_SVAs
+ .text          0x80006ba0      0x274 wdt.o
+                0x80006ba0                set_t1_period
+                0x80006bb2                set_t2_period
+                0x80006bc4                set_default_t1_period
+                0x80006bd8                set_default_t2_period
+                0x80006bec                service_t1_intr
+                0x80006bfe                service_t2_intr
+                0x80006c14                configure_wdt_cascade
+                0x80006c48                configure_wdt_independent
+ .text          0x80006e14        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .text          0x80006e14        0x0 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+ .text          0x80006e14       0xa8 /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a(libc_a-memset.o)
+                0x80006e14                memset
+                0x80006ebc                        . = ALIGN (0x4)
+                0x80006ebc                        _text_end = .
+
+.rodata         0x80006ebc     0xc538
+ *(.rodata*)
+ .rodata.str1.4
+                0x80006ebc     0x61a9 mcu_hello_world.o
+                                 0xa0 (size before relaxing)
+ *fill*         0x8000d065        0x3 0000
+ .rodata        0x8000d068       0x84 printf.o
+ .rodata.str1.4
+                0x8000d0ec      0xfa2 caliptra_ss_lib.o
+ .rodata        0x8000d0ec       0x40 caliptra_ss_lib.o
+ .rodata.str1.4
+                0x8000d12c     0x4249 mci.o
+ .rodata        0x8000d12c     0x5b10 mci.o
+                0x8000d1e4                register_groups
+                0x80012bbc                reg_init_values
+ .rodata.str1.4
+                0x80012c3c      0x803 fuse_ctrl.o
+ .rodata        0x80012c3c       0x28 fuse_ctrl.o
+ .rodata.str1.4
+                0x80012c64      0x628 lc_ctrl.o
+ .rodata        0x80012c64       0x60 lc_ctrl.o
+ .rodata.str1.4
+                0x80012cc4       0xed wdt.o
+ .rodata        0x80012cc4      0x664 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+                0x80012cc4                vendor_non_secret_prod_partition_fuses
+                0x80012d04                vendor_secret_prod_partition_fuses
+                0x80012d44                vendor_revocations_prod_partition_fuses
+                0x80012e10                vendor_hashes_prod_partition_fuses
+                0x80012e98                svn_partition_fuses
+                0x80012ea8                secret_lc_transition_partition_fuses
+                0x80012ed4                sw_manuf_partition_fuses
+                0x80012f08                partitions
+ .rodata        0x80013328       0x80 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+                0x80013328                read_lock_csr_mapping
+                0x80013368                read_lock_partition_indices
+ *(.srodata*)
+ .srodata       0x800133a8       0x4c /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+                0x800133a8                life_cycle_fuses
+                0x800133b0                cptra_ss_lock_hek_prod_7_fuses
+                0x800133b4                cptra_ss_lock_hek_prod_6_fuses
+                0x800133b8                cptra_ss_lock_hek_prod_5_fuses
+                0x800133bc                cptra_ss_lock_hek_prod_4_fuses
+                0x800133c0                cptra_ss_lock_hek_prod_3_fuses
+                0x800133c4                cptra_ss_lock_hek_prod_2_fuses
+                0x800133c8                cptra_ss_lock_hek_prod_1_fuses
+                0x800133cc                cptra_ss_lock_hek_prod_0_fuses
+                0x800133d0                vendor_hashes_manuf_partition_fuses
+                0x800133d8                vendor_test_partition_fuses
+                0x800133dc                secret_prod_partition_3_fuses
+                0x800133e0                secret_prod_partition_2_fuses
+                0x800133e4                secret_prod_partition_1_fuses
+                0x800133e8                secret_prod_partition_0_fuses
+                0x800133ec                secret_manuf_partition_fuses
+                0x800133f0                sw_test_unlock_partition_fuses
+                0x80013440                        . = ALIGN (0x4)
+                0x800133f4                        _rodata_end = .
+                0x00000001                        ASSERT ((_rodata_end < 0x80040000), ERROR: ROM size exceeds 256KiB)
+
+.rela.dyn       0x800133f4        0x0
+ .rela.text.init
+                0x800133f4        0x0 mcu_crt0.o
+ .rela.text     0x800133f4        0x0 mcu_crt0.o
+                0x21c00000                        . = 0x21c00000
+
+.mcu_sram       0x21c00000        0x0
+ *(.mcu_sram*)
+                0x21c00000                        . = ALIGN (0x4)
+                0x21c00000                        _mcu_sram_end = .
+                0x21c00000                        . = 0x21c00000
+
+.mcu_hitless_sram
+                0x21c00000        0x0
+ *(.mcu_hitless_sram*)
+                0x21c00000                        . = ALIGN (0x4)
+                0x21c00000                        _mcu_hitless_sram_end = .
+                0x00000001                        ASSERT ((_mcu_sram_end < 0x21c7ffff), ERROR: MCU SRAM size exceeds 512KiB)
+                0x00000001                        ASSERT ((_mcu_hitless_sram_end < 0x21c7ffff), ERROR: MCU SRAM size exceeds 512KiB)
+OUTPUT(mcu_hello_world.exe elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x48
+ .riscv.attributes
+                0x00000000       0x46 mcu_crt0.o
+ .riscv.attributes
+                0x00000046       0x44 mcu_hello_world.o
+ .riscv.attributes
+                0x0000008a       0x48 printf.o
+ .riscv.attributes
+                0x000000d2       0x44 caliptra_ss_lib.o
+ .riscv.attributes
+                0x00000116       0x44 mci.o
+ .riscv.attributes
+                0x0000015a       0x44 fuse_ctrl.o
+ .riscv.attributes
+                0x0000019e       0x44 lc_ctrl.o
+ .riscv.attributes
+                0x000001e2       0x44 wdt.o
+ .riscv.attributes
+                0x00000226       0x44 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .riscv.attributes
+                0x0000026a       0x44 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+ .riscv.attributes
+                0x000002ae       0x2d /home/adityab/tools/xpack-riscv-none-elf-gcc-13.2.0-2/bin/../lib/gcc/riscv-none-elf/13.2.0/../../../../riscv-none-elf/lib/rv32imc/ilp32/libc.a(libc_a-memset.o)
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 mcu_hello_world.o
+                                 0x34 (size before relaxing)
+ .comment       0x00000033       0x34 printf.o
+ .comment       0x00000033       0x34 caliptra_ss_lib.o
+ .comment       0x00000033       0x34 mci.o
+ .comment       0x00000033       0x34 fuse_ctrl.o
+ .comment       0x00000033       0x34 lc_ctrl.o
+ .comment       0x00000033       0x34 wdt.o
+ .comment       0x00000033       0x34 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .comment       0x00000033       0x34 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_info     0x00000000     0xe1fe
+ .debug_info    0x00000000      0x30b mcu_hello_world.o
+ .debug_info    0x0000030b      0x8de printf.o
+ .debug_info    0x00000be9     0x4d63 caliptra_ss_lib.o
+ .debug_info    0x0000594c     0x3ef5 mci.o
+ .debug_info    0x00009841     0x2119 fuse_ctrl.o
+ .debug_info    0x0000b95a     0x138f lc_ctrl.o
+ .debug_info    0x0000cce9      0xada wdt.o
+ .debug_info    0x0000d7c3      0x97d /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_info    0x0000e140       0xbe /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_abbrev   0x00000000     0x189b
+ .debug_abbrev  0x00000000      0x1b5 mcu_hello_world.o
+ .debug_abbrev  0x000001b5      0x2d2 printf.o
+ .debug_abbrev  0x00000487      0x523 caliptra_ss_lib.o
+ .debug_abbrev  0x000009aa      0x4ec mci.o
+ .debug_abbrev  0x00000e96      0x325 fuse_ctrl.o
+ .debug_abbrev  0x000011bb      0x36d lc_ctrl.o
+ .debug_abbrev  0x00001528      0x213 wdt.o
+ .debug_abbrev  0x0000173b       0xfd /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_abbrev  0x00001838       0x63 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_aranges  0x00000000      0x110
+ .debug_aranges
+                0x00000000       0x20 mcu_hello_world.o
+ .debug_aranges
+                0x00000020       0x20 printf.o
+ .debug_aranges
+                0x00000040       0x20 caliptra_ss_lib.o
+ .debug_aranges
+                0x00000060       0x20 mci.o
+ .debug_aranges
+                0x00000080       0x20 fuse_ctrl.o
+ .debug_aranges
+                0x000000a0       0x20 lc_ctrl.o
+ .debug_aranges
+                0x000000c0       0x20 wdt.o
+ .debug_aranges
+                0x000000e0       0x18 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_aranges
+                0x000000f8       0x18 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_rnglists
+                0x00000000     0x2d7a
+ .debug_rnglists
+                0x00000000       0x14 mcu_hello_world.o
+ .debug_rnglists
+                0x00000014      0x428 printf.o
+ .debug_rnglists
+                0x0000043c      0xec4 caliptra_ss_lib.o
+ .debug_rnglists
+                0x00001300      0xeec mci.o
+ .debug_rnglists
+                0x000021ec      0x633 fuse_ctrl.o
+ .debug_rnglists
+                0x0000281f      0x368 lc_ctrl.o
+ .debug_rnglists
+                0x00002b87      0x1f3 wdt.o
+
+.debug_line     0x00000000    0x154c3
+ .debug_line    0x00000000      0x146 mcu_hello_world.o
+ .debug_line    0x00000146     0x18ab printf.o
+ .debug_line    0x000019f1     0x7776 caliptra_ss_lib.o
+ .debug_line    0x00009167     0x602c mci.o
+ .debug_line    0x0000f193     0x3b65 fuse_ctrl.o
+ .debug_line    0x00012cf8     0x1d53 lc_ctrl.o
+ .debug_line    0x00014a4b      0x9db wdt.o
+ .debug_line    0x00015426       0x51 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_line    0x00015477       0x4c /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_str      0x00000000     0x3b03
+ .debug_str     0x00000000     0x3b03 mcu_hello_world.o
+                                0x354 (size before relaxing)
+ .debug_str     0x00003b03      0x236 printf.o
+ .debug_str     0x00003b03      0xd7c caliptra_ss_lib.o
+ .debug_str     0x00003b03      0xec6 mci.o
+ .debug_str     0x00003b03      0x6f4 fuse_ctrl.o
+ .debug_str     0x00003b03      0x64a lc_ctrl.o
+ .debug_str     0x00003b03      0x292 wdt.o
+ .debug_str     0x00003b03     0x18a3 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_str     0x00003b03      0x124 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_line_str
+                0x00000000      0x93f
+ .debug_line_str
+                0x00000000      0x93f mcu_hello_world.o
+                                0x289 (size before relaxing)
+ .debug_line_str
+                0x0000093f      0x299 printf.o
+ .debug_line_str
+                0x0000093f      0x306 caliptra_ss_lib.o
+ .debug_line_str
+                0x0000093f      0x33d mci.o
+ .debug_line_str
+                0x0000093f      0x278 fuse_ctrl.o
+ .debug_line_str
+                0x0000093f      0x28f lc_ctrl.o
+ .debug_line_str
+                0x0000093f      0x24f wdt.o
+ .debug_line_str
+                0x0000093f      0x235 /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_mmap.o
+ .debug_line_str
+                0x0000093f      0x23f /home/adityab/Downloads/caliptra/caliptra-ss_2/caliptra-ss/tools/scripts/fuse_ctrl_read_lock_map.o
+
+.debug_frame    0x00000000     0x1774
+ .debug_frame   0x00000000       0x34 mcu_hello_world.o
+ .debug_frame   0x00000034       0xcc printf.o
+ .debug_frame   0x00000100      0x8f0 caliptra_ss_lib.o
+ .debug_frame   0x000009f0      0x634 mci.o
+ .debug_frame   0x00001024      0x464 fuse_ctrl.o
+ .debug_frame   0x00001488      0x230 lc_ctrl.o
+ .debug_frame   0x000016b8       0xbc wdt.o
+
+.debug_loclists
+                0x00000000     0x8f72
+ .debug_loclists
+                0x00000000      0xa41 printf.o
+ .debug_loclists
+                0x00000a41     0x2f3e caliptra_ss_lib.o
+ .debug_loclists
+                0x0000397f     0x2743 mci.o
+ .debug_loclists
+                0x000060c2     0x1913 fuse_ctrl.o
+ .debug_loclists
+                0x000079d5     0x10a6 lc_ctrl.o
+ .debug_loclists
+                0x00008a7b      0x4f7 wdt.o

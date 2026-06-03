@@ -17,7 +17,7 @@ PLAYBOOK_RANDOM_SEED ?= $(shell date +%s)
 BUILD_CFLAGS ?=
 TEST_CFLAGS = -g -O3 -DMY_RANDOM_SEED=$(PLAYBOOK_RANDOM_SEED) $(BUILD_CFLAGS)
 VERILATOR = verilator
-GCC_PREFIX = riscv64-unknown-elf
+GCC_PREFIX = riscv-none-elf
 BUILD_DIR = $(CURDIR)
 
 ifndef CALIPTRA_SS_CLK_FREQ
@@ -430,7 +430,7 @@ mcu_program.hex: $(OFILE_CRT) $(OFILES) $(LINK)
 	# $(GCC_PREFIX)-objcopy -O verilog -R .data -R .rodata -R .srodata -R .bss -R .sbss -R .data.io -R .eh_frame --pad-to 0x20000 --no-change-warnings $(TESTNAME).exe mcu_program.hex
 	$(GCC_PREFIX)-objdump -S  $(TESTNAME).exe > $(TESTNAME).dis
 	$(GCC_PREFIX)-size        $(TESTNAME).exe | tee $(TESTNAME).size
-	riscv64-unknown-elf-nm -B -n $(TESTNAME).exe > $(TESTNAME).sym
+	$(GCC_PREFIX)-nm -B -n $(TESTNAME).exe > $(TESTNAME).sym
 	@echo Completed building $(TESTNAME)
 
 ############ lmem TEST build ###############################
@@ -450,7 +450,7 @@ mcu_lmem.hex: $(OFILE_CRT) $(OFILES) $(LINK)
 			      --no-change-warnings $(TESTNAME).exe mcu_lmem.hex
 	$(GCC_PREFIX)-objdump -S  $(TESTNAME).exe > $(TESTNAME).dis
 	$(GCC_PREFIX)-size        $(TESTNAME).exe | tee $(TESTNAME).size
-	riscv64-unknown-elf-nm -B -n $(TESTNAME).exe > $(TESTNAME).sym
+	$(GCC_PREFIX)-nm -B -n $(TESTNAME).exe > $(TESTNAME).sym
 	@echo Completed building $(TESTNAME)
 
 # $(GCC_PREFIX)-objcopy -O verilog -R .text -R .data.io -R .eh_frame --pad-to 0x20000 --no-change-warnings $(TESTNAME).exe mcu_lmem.hex
@@ -492,9 +492,8 @@ mcu_lmem.hex: $(OFILE_CRT) $(OFILES) $(LINK)
 %.o : %.s $(HEADER_FILES)
 	@echo " !!! Executing *.s files !!"
 	cp $(filter-out %/caliptra_ss_clk_freq.h, $(HEADER_FILES)) $(BUILD_DIR)
-	$(GCC_PREFIX)-cpp -I${BUILD_DIR}  $<  > $*.cpp.s
-	$(GCC_PREFIX)-as $(ABI) $*.cpp.s -o $@
-
+	$(GCC_PREFIX)-gcc -march=rv32imc_zicsr_zifencei -mabi=ilp32 \
+		-x assembler-with-cpp -I${BUILD_DIR} -c $< -o $@
 %.o : %.c $(HEADER_FILES)
 	cp $(filter-out %/caliptra_ss_clk_freq.h, $(HEADER_FILES)) $(BUILD_DIR)
 	$(GCC_PREFIX)-gcc $(includes) $(TEST_CFLAGS) -DCOMPILER_FLAGS="\"$(TEST_CFLAGS)\"" $(ABI) -nostdlib -c $< -o $@
