@@ -1,3 +1,21 @@
+# Steps to run
+**Step -1** : Open ~/.bashrc file and then do the below modifications
+          export C_INCLUDE_PATH=$C_INCLUDE_PATH:/<Your Caplitra SS directory path>/src/integration/includes
+          export C_INCLUDE_PATH=$C_INCLUDE_PATH:/<Your Caplitra SS directory path>/src/integration/test_suites/libs/riscv_hw_if
+          export C_INCLUDE_PATH=$C_INCLUDE_PATH:/<Your Caplitra SS directory path>/src/integration/rtl/soc_address_map
+          export C_INCLUDE_PATH=$C_INCLUDE_PATH:/<Your Caplitra SS directory path>/src/integration/test_suites/libs/caliptra_ss_lib
+          export C_INCLUDE_PATH=$C_INCLUDE_PATH:/<Your Caplitra SS directory path>/third_party/caliptra-rtl/src/integration/test_suites/libs/soc_ifc
+          export CALIPTRA_SS_ROOT=<Your Caplitra SS directory path>
+
+          Example : export C_INCLUDE_PATH=$C_INCLUDE_PATH:/home/adityab/Downloads/caliptra/caliptra-ss_repo1/Caliptra-SS/src/integration/includes
+
+**Step-2**: Source ~/.bashrc file using source ~/.bashrc command
+**Step-3**: clean the files using make clean command
+**Step-4**: make verilator TESTNAME=fw_test_rom use this commad to run the test
+
+
+          
+
 # Caliptra Subsystem Overview
 _*Last Update: 2025/10/12*_
 
