@@ -5,7 +5,7 @@
 # you may not use this file except in compliance with the License.
 # You may obtain a copy of the License at
 #
-# http://www.apache.org/licenses/LICENSE-2.0
+# http:#www.apache.org/licenses/LICENSE-2.0
 #
 # Unless required by applicable law or agreed to in writing, software
 # distributed under the License is distributed on an "AS IS" BASIS,
@@ -30,26 +30,26 @@ _start:
         la x1, _trap
         csrw mtvec, x1
 
-        // MRAC
-        // Disable Caches on all regions except...
-        //  - Set cacheable for ROM to improve perf
-        // Set side-effects (SE) at peripheral address regions:
-        //  - [UNMAPPED] @ 0x0000_0000:    SE
-        //  - [UNMAPPED] @ 0x1000_0000:    SE
-        //  - MCI/I3C    @ 0x2000_0000:    SE
-        //  - [UNMAPPED] @ 0x3000_0000:    SE
-        //  - [UNMAPPED] @ 0x4000_0000:    SE
-        //  - DCCM       @ 0x5000_0000: no SE
-        //  - PIC        @ 0x6000_0000:    SE
-        //  - FC/LCC     @ 0x7000_0000:    SE
-        //  - imem       @ 0x8000_0000: no SE, +Cache
-        //  - [UNMAPPED] @ 0x9000_0000:    SE
-        //  - soc_ifc    @ 0xA000_0000:    SE
-        //  - ...
-        //  - [UNMAPPED] @ 0xC000_0000:    SE
-        //  - [UNMAPPED] @ 0xD000_0000:    SE
-        //  - [UNMAPPED] @ 0xE000_0000:    SE
-        //  - [UNMAPPED] @ 0xF000_0000:    SE
+        # MRAC
+        # Disable Caches on all regions except...
+        #  - Set cacheable for ROM to improve perf
+        # Set side-effects (SE) at peripheral address regions:
+        #  - [UNMAPPED] @ 0x0000_0000:    SE
+        #  - [UNMAPPED] @ 0x1000_0000:    SE
+        #  - MCI/I3C    @ 0x2000_0000:    SE
+        #  - [UNMAPPED] @ 0x3000_0000:    SE
+        #  - [UNMAPPED] @ 0x4000_0000:    SE
+        #  - DCCM       @ 0x5000_0000: no SE
+        #  - PIC        @ 0x6000_0000:    SE
+        #  - FC/LCC     @ 0x7000_0000:    SE
+        #  - imem       @ 0x8000_0000: no SE, +Cache
+        #  - [UNMAPPED] @ 0x9000_0000:    SE
+        #  - soc_ifc    @ 0xA000_0000:    SE
+        #  - ...
+        #  - [UNMAPPED] @ 0xC000_0000:    SE
+        #  - [UNMAPPED] @ 0xD000_0000:    SE
+        #  - [UNMAPPED] @ 0xE000_0000:    SE
+        #  - [UNMAPPED] @ 0xF000_0000:    SE
         li t0, 0xAAA9A2AA
         csrw mrac, t0
         fence.i
@@ -82,42 +82,42 @@ _finish:
 .align 4
 _trap:
     la t0, STDOUT
-    // sep '.'
+    # sep '.'
     li a0, 0x2e
     sb a0, 0(t0)
-    // mcause
+    # mcause
     csrr a0, mcause
     fence.i
 .rept 8
     putnibble
 .endr
-    // sep '.'
+    # sep '.'
     li a0, 0x2e
     sb a0, 0(t0)
-    // mscause
+    # mscause
     csrr a0, mscause
     fence.i
 .rept 8
     putnibble
 .endr
-    // sep '.'
+    # sep '.'
     li a0, 0x2e
     sb a0, 0(t0)
-    // mepc
+    # mepc
     csrr a0, mepc
     fence.i
 .rept 8
     putnibble
 .endr
-    // sep '.'
+    # sep '.'
     li a0, 0x2e
     sb a0, 0(t0)
-    // mtval
+    # mtval
     csrr a0, mtval
     fence.i
 .rept 8
     putnibble
 .endr
-    // Failure
+    # Failure
     li a0, 1 # failure
     j _finish
