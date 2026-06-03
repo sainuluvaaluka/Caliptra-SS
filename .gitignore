@@ -7,3 +7,4 @@ tools/scripts/mcu_program.bin
 tools/scripts/*.bin
 tools/scripts/*.hex
 tools/scripts/*.exe
+*.bin
