@@ -1,1 +1,0 @@
-#define CALIPTRA_SS_CLK_FREQ 400

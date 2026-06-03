@@ -3,3 +3,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+tools/scripts/mcu_program.bin
+tools/scripts/*.bin
+tools/scripts/*.hex
+tools/scripts/*.exe
